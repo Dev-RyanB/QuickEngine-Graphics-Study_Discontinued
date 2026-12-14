@@ -1,6 +1,6 @@
 >	QuickEngine Graphics Study                                                             
 >	QuickEngine Graphics Study README													   
->	Copyright 2019 MonsterLock <https://github.com/MonsterLock>							   
+>	Copyright 2019 RyanB <https://github.com/Dev-RyanB>							   
 >	                                                                                       
 >	This file is part of the QuickEngine Graphics Study.								   
 >	                                                                                       
